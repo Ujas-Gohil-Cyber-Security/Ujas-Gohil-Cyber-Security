@@ -1,308 +1,108 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/ghost-protocol-banner-mobile.svg">
-  <img src="assets/ghost-protocol-banner.svg" width="100%" alt="Ghost Protocol: Ujas Gohil, security engineering dossier. Think like an attacker. Build like a defender. An AI agent call passes policy and risk checks, then is allowed, flagged, or held for a human.">
-</picture>
+<sub><code>SYS.ID // GHOST-PROTOCOL-01</code> &nbsp;|&nbsp; <code>STATUS // ACTIVE</code> &nbsp;|&nbsp; <code>LOC // AHMEDABAD, IN</code></sub>
 
-**Cybersecurity student** | Python security development | Network security | AI security
+# GHOST PROTOCOL
 
-<a href="https://ujas-gohil-cyber-security.me"><img src="assets/link-website.svg" height="40" alt="Website"></a>
-<a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories"><img src="assets/link-github.svg" height="40" alt="GitHub repositories"></a>
-<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+**UJAS GOHIL**
+<br/>
+<code>Cybersecurity Student</code> &nbsp;·&nbsp; <code>Python Security Development</code> &nbsp;·&nbsp; <code>Network Security</code> &nbsp;·&nbsp; <code>AI Security</code>
+
+<br/>
+
+> **THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.**
+
+<br/>
+
+<a href="https://ujas-gohil-cyber-security.me" target="_blank"><img src="https://img.shields.io/badge/PORTAL-UJAS--GOHIL--CYBER--SECURITY.ME-0D1117?style=for-the-badge&labelColor=00FF9C" alt="Visit Personal Website: ujas-gohil-cyber-security.me" /></a>
+&nbsp;
+<a href="https://github.com/Ujas-Gohil-Cyber-Security" target="_blank"><img src="https://img.shields.io/badge/GITHUB-PROFILE-0D1117?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=00E5FF" alt="Visit GitHub Profile: Ujas-Gohil-Cyber-Security" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D1117?style=for-the-badge&labelColor=F59E0B" alt="Visit LinkedIn Profile: ujasgohil-cybersecurity" /></a>
+
+<br/><br/>
+
+<!-- CUSTOM HUD NAVIGATION PANEL -->
+<sub><strong>NAVIGATION INTERFACE</strong></sub>
+<br/>
+<a href="#operator-profile"><img src="https://img.shields.io/badge/01-IDENTITY-161B22?style=flat-square&labelColor=00E5FF" alt="[IDENTITY]" /></a>
+<a href="#project-archive"><img src="https://img.shields.io/badge/02-PROJECT%20ARCHIVE-161B22?style=flat-square&labelColor=00FF9C" alt="[PROJECT ARCHIVE]" /></a>
+<a href="#ai-security"><img src="https://img.shields.io/badge/03-AI%20SECURITY-161B22?style=flat-square&labelColor=00FF9C" alt="[AI SECURITY]" /></a>
+<a href="#domain-map"><img src="https://img.shields.io/badge/04-DOMAIN%20MAP-161B22?style=flat-square&labelColor=00E5FF" alt="[DOMAIN MAP]" /></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/05-TECH%20STACK-161B22?style=flat-square&labelColor=00E5FF" alt="[TECH STACK]" /></a>
+<a href="#research-log"><img src="https://img.shields.io/badge/06-RESEARCH%20LOG-161B22?style=flat-square&labelColor=F59E0B" alt="[RESEARCH LOG]" /></a>
+<a href="#github-intelligence"><img src="https://img.shields.io/badge/07-GITHUB%20INTEL-161B22?style=flat-square&labelColor=00E5FF" alt="[GITHUB INTELLIGENCE]" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/08-CONNECT-161B22?style=flat-square&labelColor=F59E0B" alt="[CONNECT]" /></a>
 
 </div>
 
-## Operator profile
+---
 
-I'm Ujas, a diploma student learning cybersecurity by building the tools: capturing packets, writing detection rules, auditing web targets, and putting a checkpoint between AI agents and the actions they request.
+<sub><code>SECTION 01 // DOSSIER</code></sub>
 
-Building is how I test whether I understand something. My current ground is network security, Python automation, and the security problems that appear when software starts acting on its own.
+## OPERATOR PROFILE
 
-## Flagship: AgentGuard V3
+I am **Ujas Gohil**, a cybersecurity student and Python security developer based in Ahmedabad, India. I spend my time in the Linux terminal auditing web applications, inspecting live network traffic, and translating security concepts into working open-source tools.
 
-**A zero-trust style checkpoint for AI agent tool calls.** An agent doesn't run a tool directly. It sends the request to AgentGuard, which scores it, checks it against policy, records it, and returns a verdict.
+Rather than treating security tools as black boxes, I build lightweight implementations from scratch—covering reconnaissance, packet analysis, web auditing, intrusion detection, and emerging AI agent governance—to understand how attacks work at the protocol and code level and how to engineer stronger defenses.
 
-```mermaid
-flowchart TD
-    A[Agent tool call] --> B{Policy rules and<br>risk score 0 to 100}
-    B -->|under 40| G[GREEN: run]
-    B -->|40 to 74| Y[YELLOW: run and warn]
-    B -->|75+ or violation| R[RED: hold]
-    R --> H[Human approves or rejects]
-```
+| Field | Verified Record |
+| :--- | :--- |
+| **Role** | Cybersecurity Student & Python Security Developer |
+| **Primary Focus** | Python Security Tooling, Network Traffic Analysis, Web Security, AI Agent Security |
+| **Operating Environment** | Linux daily driver, CLI workflows, open-source security development |
+| **Trajectory** | Diploma in IT · Python & Ethical Hacking Internships (2025) · Preparing for Degree Admission |
+| **Objective** | Cybersecurity Engineer specializing in defensive tooling and AI-era security systems |
 
-| Idea | What the code does today |
-|---|---|
-| Agent governance | Every request sent to the proxy gets a verdict and an audit log entry |
-| Policy enforcement | Rules for filesystem writes, destructive database queries and privileged terminal commands |
-| Risk-based decisions | Heuristic scoring with MITRE ATT&CK and OWASP LLM Top 10 tags |
-| Human in the loop | RED requests wait in a queue to be approved or rejected |
-| Prompt injection | A simple phrase match, not a trained detector |
+---
 
-**Includes:** FastAPI backend, Streamlit dashboard (KPIs, incident queue, logs), SQLite audit log, and an agent traffic simulator.<br>
-**Status:** learning prototype. Tool execution is simulated, and authentication is not ready for real deployment.<br>
-**Built with:** Python, FastAPI, SQLAlchemy, SQLite, Streamlit, JWT
+<sub><code>SECTION 02 // DEPLOYED & ACTIVE SYSTEMS</code></sub>
 
-[**Open AgentGuard V3**](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3)
+## PROJECT ARCHIVE
 
-## Project archive
+### Flagship Initiative
 
-### Reconnaissance and attack surface
-
-**[Advanced Recon Tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool)** takes one domain and builds a picture of what it exposes.
-
-- DNS records, WHOIS data and TLS certificate details
-- Security header audit with a score, plus technology fingerprinting
-- Threaded TCP connect scan of common ports, with JSON and text reports
-
-**Built with:** Python, Rich, Requests, dnspython, python-whois
+<table>
+  <tr>
+    <td>
+      <sub><code>01 // AI SECURITY</code> &nbsp;·&nbsp; <code>STATUS: FLAGSHIP · ACTIVE DEVELOPMENT</code></sub>
+      <h3><a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3">AGENTGUARD V3 — AI Agent Governance &amp; Zero-Trust Security Architecture</a></h3>
+      <p><strong>Mission:</strong> Exploring defensive control layers for autonomous AI agents—applying zero-trust principles so agent actions, tool invocations, and external interactions remain inspectable, policy-bound, and auditable rather than implicitly trusted.</p>
+      <p><strong>Core Focus:</strong> AI Security · Zero-Trust Agent Governance · Policy Enforcement Design · Python</p>
+      <a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-AGENTGUARD--V3-0D1117?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=00FF9C" alt="Open AgentGuard-V3 Repository" /></a>
+      &nbsp;
+      <a href="#ai-security"><img src="https://img.shields.io/badge/ARCHITECTURE-VIEW%20BRIEFING-161B22?style=for-the-badge&labelColor=00E5FF" alt="Jump to AI Security Architecture Section" /></a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>See a real header audit from the tool</summary>
-<br>
-<img src="https://raw.githubusercontent.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/main/screenshots/security.png" width="100%" alt="Terminal output of the recon tool's security header audit, listing each header with its status and severity">
+<summary><strong>01 // AGENTGUARD V3 — INSPECT PROJECT DOSSIER</strong></summary>
+
+<br/>
+
+- **Classification:** AI Security / Autonomous Agent Governance
+- **Development State:** `CURRENTLY DEVELOPING` (Flagship Research & Engineering Track)
+- **Architectural Premise:** Traditional perimeter security assumes static software paths; AI agents dynamically select tools and actions at runtime. AgentGuard V3 investigates how zero-trust boundaries, explicit policy evaluation, and least-privilege controls can govern agent behavior before actions execute.
+- **Implemented vs. Roadmap Boundary:** Active repository development focuses on core governance patterns and architecture; expanded evaluation modules and broader ecosystem integrations remain part of ongoing research.
+- **Direct Links:** [Repository Source](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3) · [Issue Tracker](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/issues)
+
 </details>
 
-### Network defense
-
-**[Mini IDS](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids)** is my study of how intrusion detection rules work.
-
-- Port scan rule: 10 or more destination ports from one source in 30 seconds
-- Ping sweep rule: 15 or more echo requests from one source in 30 seconds
-- Rich terminal dashboard, with alerts logged as JSON and text
-
-**Status:** in progress. The two rules are implemented; continuous live capture still needs a fix.<br>
-**Built with:** Python, Scapy, Rich
-
-### Network traffic analysis
-
-**[Advanced Packet Sniffer](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer)** shows what is moving across an interface, packet by packet.
-
-- Labels TCP, UDP, ICMP, DNS and port 80 traffic
-- Shows addresses, ports, length and TCP flags
-- Filters out some noisy traffic (including port 443) and logs the rest
-
-**Built with:** Python, Scapy, Colorama | [Screenshot](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer/blob/main/screenshots/code-output.png)
-
-### Web application security
-
-**[Advanced Web Security Scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner)** is a small crawler that probes for first-pass web weaknesses.
-
-- Reflected XSS and error-based SQL injection probes
-- Checks for CSP, HSTS and X-Frame-Options
-- Follows a few links under the target URL and writes a JSON report
-
-**Status:** early prototype. Treat every result as a lead to verify by hand.<br>
-**Built with:** Python, Requests, Beautiful Soup
-
-> Run these tools only against systems you own or have written permission to test.
-
-## Security domain map
-
-| Domain | Where it shows up |
-|---|---|
-| **AI security** | AgentGuard V3 |
-| **Defensive security** | Mini IDS, AgentGuard V3 |
-| **Network security** | Packet Sniffer, Mini IDS, Recon Tool |
-| **Web application security** | Web Security Scanner, Recon Tool |
-| **Offensive security** (recon and testing) | Recon Tool, Web Security Scanner |
-| **Python security automation** | All five projects |
-
-## Technical arsenal
-
-Technologies used in the projects above. This lists what I have built with, not a claim of mastery.
-
-| Area | In my code |
-|---|---|
-| Language | Python |
-| Packets and networking | Scapy, `socket`, `ssl`, dnspython, python-whois |
-| Web | Requests, Beautiful Soup, HTTPX |
-| Backend and data | FastAPI, Pydantic, SQLAlchemy, SQLite |
-| Interfaces | Streamlit, Rich, Colorama |
-| Tooling | Git, GitHub, Dockerfiles |
-
-## How I work
-
-- **Verify before trusting.** A tool that says "safe" has to earn it.
-- **Understand before automating.** Learn the protocol, then script it.
-- **Test assumptions.** Run it, break it, read what actually happened.
-- **Design with security in mind.** Including in the security tool itself.
-- **Document what you build.** Limits included.
-
-## Current focus
-
-| Stage | Work |
-|---|---|
-| **Built** | Agent action gating, web recon, packet capture and display, detection rules |
-| **Next fixes** | Mini IDS continuous capture; AgentGuard authentication and tests |
-| **Exploring** | AI agent security, network defense |
-| **Later ideas** | Subdomain enumeration, PCAP export, form-based web testing |
-
-## Connect
-
-Interested in network defense, security tooling or AI agent safety? Compare notes with me.
-
-- **Website:** [ujas-gohil-cyber-security.me](https://ujas-gohil-cyber-security.me)
-- **GitHub:** [Ujas-Gohil-Cyber-Security](https://github.com/Ujas-Gohil-Cyber-Security)
-- **LinkedIn:** [ujasgohil-cybersecurity](https://www.linkedin.com/in/ujasgohil-cybersecurity/)
-
-<div align="center">
-
-**Think like an attacker. Build like a defender.**
-
-</div>
-<div align="center">
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/ghost-protocol-banner-mobile.svg">
-  <img src="assets/ghost-protocol-banner.svg" width="100%" alt="Ghost Protocol: Ujas Gohil, security engineering dossier. Think like an attacker. Build like a defender. An AI agent call passes policy and risk checks, then is allowed, flagged, or held for a human.">
-</picture>
-
-**Cybersecurity student** | Python security development | Network security | AI security
-
-<a href="https://ujas-gohil-cyber-security.me"><img src="assets/link-website.svg" height="40" alt="Website"></a>
-<a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories"><img src="assets/link-github.svg" height="40" alt="GitHub repositories"></a>
-<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
-
-</div>
-
-## Operator profile
-
-I'm Ujas, a diploma student learning cybersecurity by building the tools: capturing packets, writing detection rules, auditing web targets, and putting a checkpoint between AI agents and the actions they request.
-
-Building is how I test whether I understand something. My current ground is network security, Python automation, and the security problems that appear when software starts acting on its own.
-
-## Flagship: AgentGuard V3
-
-**A zero-trust style checkpoint for AI agent tool calls.** An agent doesn't run a tool directly. It sends the request to AgentGuard, which scores it, checks it against policy, records it, and returns a verdict.
-
-```mermaid
-flowchart TD
-    A[Agent tool call] --> B{Policy rules and<br>risk score 0 to 100}
-    B -->|under 40| G[GREEN: run]
-    B -->|40 to 74| Y[YELLOW: run and warn]
-    B -->|75+ or violation| R[RED: hold]
-    R --> H[Human approves or rejects]
-```
-
-| Idea | What the code does today |
-|---|---|
-| Agent governance | Every request sent to the proxy gets a verdict and an audit log entry |
-| Policy enforcement | Rules for filesystem writes, destructive database queries and privileged terminal commands |
-| Risk-based decisions | Heuristic scoring with MITRE ATT&CK and OWASP LLM Top 10 tags |
-| Human in the loop | RED requests wait in a queue to be approved or rejected |
-| Prompt injection | A simple phrase match, not a trained detector |
-
-**Includes:** FastAPI backend, Streamlit dashboard (KPIs, incident queue, logs), SQLite audit log, and an agent traffic simulator.<br>
-**Status:** learning prototype. Tool execution is simulated, and authentication is not ready for real deployment.<br>
-**Built with:** Python, FastAPI, SQLAlchemy, SQLite, Streamlit, JWT
-
-[**Open AgentGuard V3**](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3)
-
-## Project archive
-
-### Reconnaissance and attack surface
-
-**[Advanced Recon Tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool)** takes one domain and builds a picture of what it exposes.
-
-- DNS records, WHOIS data and TLS certificate details
-- Security header audit with a score, plus technology fingerprinting
-- Threaded TCP connect scan of common ports, with JSON and text reports
-
-**Built with:** Python, Rich, Requests, dnspython, python-whois
-
-<details>
-<summary>See a real header audit from the tool</summary>
-<br>
-<img src="https://raw.githubusercontent.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/main/screenshots/security.png" width="100%" alt="Terminal output of the recon tool's security header audit, listing each header with its status and severity">
-</details>
-
-### Network defense
-
-**[Mini IDS](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids)** is my study of how intrusion detection rules work.
-
-- Port scan rule: 10 or more destination ports from one source in 30 seconds
-- Ping sweep rule: 15 or more echo requests from one source in 30 seconds
-- Rich terminal dashboard, with alerts logged as JSON and text
-
-**Status:** in progress. The two rules are implemented; continuous live capture still needs a fix.<br>
-**Built with:** Python, Scapy, Rich
-
-### Network traffic analysis
-
-**[Advanced Packet Sniffer](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer)** shows what is moving across an interface, packet by packet.
-
-- Labels TCP, UDP, ICMP, DNS and port 80 traffic
-- Shows addresses, ports, length and TCP flags
-- Filters out some noisy traffic (including port 443) and logs the rest
-
-**Built with:** Python, Scapy, Colorama | [Screenshot](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer/blob/main/screenshots/code-output.png)
-
-### Web application security
-
-**[Advanced Web Security Scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner)** is a small crawler that probes for first-pass web weaknesses.
-
-- Reflected XSS and error-based SQL injection probes
-- Checks for CSP, HSTS and X-Frame-Options
-- Follows a few links under the target URL and writes a JSON report
-
-**Status:** early prototype. Treat every result as a lead to verify by hand.<br>
-**Built with:** Python, Requests, Beautiful Soup
-
-> Run these tools only against systems you own or have written permission to test.
-
-## Security domain map
-
-| Domain | Where it shows up |
-|---|---|
-| **AI security** | AgentGuard V3 |
-| **Defensive security** | Mini IDS, AgentGuard V3 |
-| **Network security** | Packet Sniffer, Mini IDS, Recon Tool |
-| **Web application security** | Web Security Scanner, Recon Tool |
-| **Offensive security** (recon and testing) | Recon Tool, Web Security Scanner |
-| **Python security automation** | All five projects |
-
-## Technical arsenal
-
-Technologies used in the projects above. This lists what I have built with, not a claim of mastery.
-
-| Area | In my code |
-|---|---|
-| Language | Python |
-| Packets and networking | Scapy, `socket`, `ssl`, dnspython, python-whois |
-| Web | Requests, Beautiful Soup, HTTPX |
-| Backend and data | FastAPI, Pydantic, SQLAlchemy, SQLite |
-| Interfaces | Streamlit, Rich, Colorama |
-| Tooling | Git, GitHub, Dockerfiles |
-
-## How I work
-
-- **Verify before trusting.** A tool that says "safe" has to earn it.
-- **Understand before automating.** Learn the protocol, then script it.
-- **Test assumptions.** Run it, break it, read what actually happened.
-- **Design with security in mind.** Including in the security tool itself.
-- **Document what you build.** Limits included.
-
-## Current focus
-
-| Stage | Work |
-|---|---|
-| **Built** | Agent action gating, web recon, packet capture and display, detection rules |
-| **Next fixes** | Mini IDS continuous capture; AgentGuard authentication and tests |
-| **Exploring** | AI agent security, network defense |
-| **Later ideas** | Subdomain enumeration, PCAP export, form-based web testing |
-
-## Connect
-
-Interested in network defense, security tooling or AI agent safety? Compare notes with me.
-
-- **Website:** [ujas-gohil-cyber-security.me](https://ujas-gohil-cyber-security.me)
-- **GitHub:** [Ujas-Gohil-Cyber-Security](https://github.com/Ujas-Gohil-Cyber-Security)
-- **LinkedIn:** [ujasgohil-cybersecurity](https://www.linkedin.com/in/ujasgohil-cybersecurity/)
-
-<div align="center">
-
-**Think like an attacker. Build like a defender.**
-
-</div>
+<br/>
+
+### Core Security Engineering Archive
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>02 // NETWORK DEFENSE</code> &nbsp;·&nbsp; <code>CURRENTLY DEVELOPING</code></sub>
+      <h4><a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids">MINI IDS</a></h4>
+      <p>Lightweight, signature-based Intrusion Detection System built as an accessible alternative to complex enterprise IDS platforms. Watches TCP, UDP, and ICMP network traffic for suspicious patterns.</p>
+      <ul>
+        <li>Live packet inspection via Scapy</li>
+        <li>Rule-based anomaly detection</li>
+        <li>Real-time threat alerting</li>
+      </ul>
+      <p><code>Python</code> <code>Scapy</code> <code>TCP/UDP/ICMP</code></p>
+      <a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids"><img src="
