@@ -1,398 +1,333 @@
+<a name="top"></a>
+
 <div align="center">
 
-<sub><code>SYS.ID // GHOST-PROTOCOL-01</code> &nbsp;|&nbsp; <code>STATUS // ACTIVE</code> &nbsp;|&nbsp; <code>LOC // AHMEDABAD, IN</code></sub>
+<sub><code>CYBER INTELLIGENCE INTERFACE</code></sub>
 
 # GHOST PROTOCOL
 
-**UJAS GOHIL**
-<br/>
-<code>Cybersecurity Student</code> &nbsp;·&nbsp; <code>Python Security Development</code> &nbsp;·&nbsp; <code>Network Security</code> &nbsp;·&nbsp; <code>AI Security</code>
+## Ujas Gohil
 
-<br/>
+<kbd>Cybersecurity Student</kbd> <kbd>Python Security Development</kbd> <kbd>Network Security</kbd> <kbd>AI Security</kbd>
 
-> **THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.**
+**THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.**
 
-<br/>
+<a href="https://ujas-gohil-cyber-security.me"><img src="https://img.shields.io/badge/WEBSITE-OPEN%20PORTFOLIO-00E599?style=for-the-badge&labelColor=0D1117&logo=googlechrome&logoColor=white" alt="Open portfolio website"></a>
+<a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-BROWSE%20CODE-22D3EE?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Browse GitHub repositories"></a>
+<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FFB000?style=for-the-badge&labelColor=0D1117" alt="Connect on LinkedIn"></a>
 
-<a href="https://ujas-gohil-cyber-security.me" target="_blank"><img src="https://img.shields.io/badge/PORTAL-UJAS--GOHIL--CYBER--SECURITY.ME-0D1117?style=for-the-badge&labelColor=00FF9C" alt="Visit Personal Website: ujas-gohil-cyber-security.me" /></a>
-&nbsp;
-<a href="https://github.com/Ujas-Gohil-Cyber-Security" target="_blank"><img src="https://img.shields.io/badge/GITHUB-PROFILE-0D1117?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=00E5FF" alt="Visit GitHub Profile: Ujas-Gohil-Cyber-Security" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D1117?style=for-the-badge&labelColor=F59E0B" alt="Visit LinkedIn Profile: ujasgohil-cybersecurity" /></a>
+---
 
-<br/><br/>
-
-<!-- CUSTOM HUD NAVIGATION PANEL -->
-<sub><strong>NAVIGATION INTERFACE</strong></sub>
-<br/>
-<a href="#operator-profile"><img src="https://img.shields.io/badge/01-IDENTITY-161B22?style=flat-square&labelColor=00E5FF" alt="[IDENTITY]" /></a>
-<a href="#project-archive"><img src="https://img.shields.io/badge/02-PROJECT%20ARCHIVE-161B22?style=flat-square&labelColor=00FF9C" alt="[PROJECT ARCHIVE]" /></a>
-<a href="#ai-security"><img src="https://img.shields.io/badge/03-AI%20SECURITY-161B22?style=flat-square&labelColor=00FF9C" alt="[AI SECURITY]" /></a>
-<a href="#domain-map"><img src="https://img.shields.io/badge/04-DOMAIN%20MAP-161B22?style=flat-square&labelColor=00E5FF" alt="[DOMAIN MAP]" /></a>
-<a href="#tech-stack"><img src="https://img.shields.io/badge/05-TECH%20STACK-161B22?style=flat-square&labelColor=00E5FF" alt="[TECH STACK]" /></a>
-<a href="#research-log"><img src="https://img.shields.io/badge/06-RESEARCH%20LOG-161B22?style=flat-square&labelColor=F59E0B" alt="[RESEARCH LOG]" /></a>
-<a href="#github-intelligence"><img src="https://img.shields.io/badge/07-GITHUB%20INTEL-161B22?style=flat-square&labelColor=00E5FF" alt="[GITHUB INTELLIGENCE]" /></a>
-<a href="#connect"><img src="https://img.shields.io/badge/08-CONNECT-161B22?style=flat-square&labelColor=F59E0B" alt="[CONNECT]" /></a>
+<a href="#identity"><img src="https://img.shields.io/badge/01-IDENTITY-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Identity"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/02-PROJECT%20ARCHIVE-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Project Archive"></a>
+<a href="#ai-security"><img src="https://img.shields.io/badge/03-AI%20SECURITY-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Ai Security"></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/04-TECH%20STACK-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Tech Stack"></a>
+<a href="#research-log"><img src="https://img.shields.io/badge/05-RESEARCH%20LOG-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Research Log"></a>
+<a href="#github-intel"><img src="https://img.shields.io/badge/06-GITHUB%20INTEL-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Github Intel"></a>
+<a href="#connect"><img src="https://img.shields.io/badge/07-CONNECT-21262D?style=flat-square&labelColor=0D1117" height="28" alt="Connect"></a>
 
 </div>
 
----
+<a name="identity"></a>
 
-<sub><code>SECTION 01 // DOSSIER</code></sub>
+## `01` Operator profile
 
-## OPERATOR PROFILE
+I'm a diploma IT student learning cybersecurity by building the tools: capturing packets, writing detection rules, auditing web targets and putting a checkpoint between AI agents and the actions they request.
 
-I am **Ujas Gohil**, a cybersecurity student and Python security developer based in Ahmedabad, India. I spend my time in the Linux terminal auditing web applications, inspecting live network traffic, and translating security concepts into working open-source tools.
+| Mission | Built with |
+|---|---|
+| **Observe** traffic | [Packet Sniffer](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer) |
+| **Detect** scans | [Mini IDS](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids) |
+| **Probe** targets | [Recon Tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool) · [Web Scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner) |
+| **Govern** AI agents | [AgentGuard V3](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3) |
 
-Rather than treating security tools as black boxes, I build lightweight implementations from scratch—covering reconnaissance, packet analysis, web auditing, intrusion detection, and emerging AI agent governance—to understand how attacks work at the protocol and code level and how to engineer stronger defenses.
+<a name="projects"></a>
 
-| Field | Verified Record |
-| :--- | :--- |
-| **Role** | Cybersecurity Student & Python Security Developer |
-| **Primary Focus** | Python Security Tooling, Network Traffic Analysis, Web Security, AI Agent Security |
-| **Operating Environment** | Linux daily driver, CLI workflows, open-source security development |
-| **Trajectory** | Diploma in IT · Python & Ethical Hacking Internships (2025) · Preparing for Degree Admission |
-| **Objective** | Cybersecurity Engineer specializing in defensive tooling and AI-era security systems |
+## `02` Security project archive
 
----
+<table width="100%"><tr><td>
 
-<sub><code>SECTION 02 // DEPLOYED & ACTIVE SYSTEMS</code></sub>
+<sub><code>FILE 01</code> &nbsp; <b>FLAGSHIP · AI SECURITY</b> &nbsp; <code>STATUS: LEARNING PROTOTYPE</code></sub>
 
-## PROJECT ARCHIVE
+## [AgentGuard V3 ↗](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3)
 
-### Flagship Initiative
+**A zero-trust style checkpoint for AI agent tool calls.** An agent sends its request to AgentGuard, which checks policy, scores the risk, records it and returns a verdict.
 
-<table>
-  <tr>
-    <td>
-      <sub><code>01 // AI SECURITY</code> &nbsp;·&nbsp; <code>STATUS: FLAGSHIP · ACTIVE DEVELOPMENT</code></sub>
-      <h3><a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3">AGENTGUARD V3 — AI Agent Governance &amp; Zero-Trust Security Architecture</a></h3>
-      <p><strong>Mission:</strong> Exploring defensive control layers for autonomous AI agents—applying zero-trust principles so agent actions, tool invocations, and external interactions remain inspectable, policy-bound, and auditable rather than implicitly trusted.</p>
-      <p><strong>Core Focus:</strong> AI Security · Zero-Trust Agent Governance · Policy Enforcement Design · Python</p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-AGENTGUARD--V3-0D1117?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=00FF9C" alt="Open AgentGuard-V3 Repository" /></a>
-      &nbsp;
-      <a href="#ai-security"><img src="https://img.shields.io/badge/ARCHITECTURE-VIEW%20BRIEFING-161B22?style=for-the-badge&labelColor=00E5FF" alt="Jump to AI Security Architecture Section" /></a>
-    </td>
-  </tr>
-</table>
+<sub><b>STACK</b> &nbsp; Python · FastAPI · Pydantic · SQLAlchemy · SQLite · Streamlit · JWT</sub>
 
-<details>
-<summary><strong>01 // AGENTGUARD V3 — INSPECT PROJECT DOSSIER</strong></summary>
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20AGENTGUARD%20V3-00E599?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" height="28" alt="Open the AGENTGUARD V3 repository"></a>
 
-<br/>
-
-- **Classification:** AI Security / Autonomous Agent Governance
-- **Development State:** `CURRENTLY DEVELOPING` (Flagship Research & Engineering Track)
-- **Architectural Premise:** Traditional perimeter security assumes static software paths; AI agents dynamically select tools and actions at runtime. AgentGuard V3 investigates how zero-trust boundaries, explicit policy evaluation, and least-privilege controls can govern agent behavior before actions execute.
-- **Implemented vs. Roadmap Boundary:** Active repository development focuses on core governance patterns and architecture; expanded evaluation modules and broader ecosystem integrations remain part of ongoing research.
-- **Direct Links:** [Repository Source](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3) · [Issue Tracker](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/issues)
-
-</details>
-
-<br/>
-
-### Core Security Engineering Archive
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>02 // NETWORK DEFENSE</code> &nbsp;·&nbsp; <code>CURRENTLY DEVELOPING</code></sub>
-      <h4><a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids">MINI IDS</a></h4>
-      <p>Lightweight, signature-based Intrusion Detection System built as an accessible alternative to complex enterprise IDS platforms. Watches TCP, UDP, and ICMP network traffic for suspicious patterns.</p>
-      <ul>
-        <li>Live packet inspection via Scapy</li>
-        <li>Rule-based anomaly detection</li>
-        <li>Real-time threat alerting</li>
-      </ul>
-      <p><code>Python</code> <code>Scapy</code> <code>TCP/UDP/ICMP</code></p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids"><img src="https://img.shields.io/badge/REPOSITORY-MINI--IDS-0D1117?style=flat-square&logo=github&logoColor=0D1117&labelColor=00E5FF" alt="Open mini-ids repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>03 // WEB SECURITY</code> &nbsp;·&nbsp; <code>BUILT</code></sub>
-      <h4><a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner">ADVANCED WEB SECURITY SCANNER</a></h4>
-      <p>Automated web application auditing utility designed to systematically surface OWASP-class misconfigurations and vulnerabilities without error-prone manual checks.</p>
-      <ul>
-        <li>Automated security header &amp; config auditing</li>
-        <li>Reflected XSS entry-point detection</li>
-        <li>Human-readable vulnerability reporting</li>
-      </ul>
-      <p><code>Python</code> <code>Requests</code> <code>BeautifulSoup</code> <code>OWASP</code></p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner"><img src="https://img.shields.io/badge/REPOSITORY-WEB--SCANNER-0D1117?style=flat-square&logo=github&logoColor=0D1117&labelColor=00FF9C" alt="Open advanced-web-security-scanner repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>04 // RECONNAISSANCE</code> &nbsp;·&nbsp; <code>BUILT</code></sub>
-      <h4><a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool">ADVANCED RECON TOOL</a></h4>
-      <p>Python reconnaissance automation tool built for structured ethical hacking, port discovery, and web-surface enumeration workflows.</p>
-      <ul>
-        <li>Automated target reconnaissance pipeline</li>
-        <li>Port scanning &amp; web security discovery</li>
-        <li>Built for repeatable infosec &amp; lab workflows</li>
-      </ul>
-      <p><code>Python</code> <code>Networking</code> <code>Recon Automation</code></p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool"><img src="https://img.shields.io/badge/REPOSITORY-RECON--TOOL-0D1117?style=flat-square&logo=github&logoColor=0D1117&labelColor=00FF9C" alt="Open advanced-recon-tool repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>05 // TRAFFIC INTELLIGENCE</code> &nbsp;·&nbsp; <code>BUILT</code></sub>
-      <h4><a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer">ADVANCED PACKET SNIFFER</a></h4>
-      <p>Low-level Python packet capture and inspection tool engineered to analyze network traffic behavior and protocol payloads directly from the wire.</p>
-      <ul>
-        <li>Live network traffic capture</li>
-        <li>Protocol-level packet inspection</li>
-        <li>Designed for hands-on traffic analysis</li>
-      </ul>
-      <p><code>Python</code> <code>Packet Analysis</code> <code>TCP/IP</code></p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer"><img src="https://img.shields.io/badge/REPOSITORY-PACKET--SNIFFER-0D1117?style=flat-square&logo=github&logoColor=0D1117&labelColor=00FF9C" alt="Open advanced-packet-sniffer repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>06 // NETWORK MONITORING</code> &nbsp;·&nbsp; <code>BUILT</code></sub>
-      <h4><a href="https://github.com/Ujas-Gohil-Cyber-Security/cyberwatch">CYBERWATCH</a></h4>
-      <p>Real-time TCP connection monitoring and network analysis tool providing visibility into active host connections and anomalous port activity.</p>
-      <ul>
-        <li>Real-time TCP connection monitoring</li>
-        <li>Suspicious port warning detection</li>
-        <li>Live terminal monitoring dashboard</li>
-      </ul>
-      <p><code>Python</code> <code>TCP Monitoring</code> <code>Network Defense</code></p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security/cyberwatch"><img src="https://img.shields.io/badge/REPOSITORY-CYBERWATCH-0D1117?style=flat-square&logo=github&logoColor=0D1117&labelColor=00FF9C" alt="Open cyberwatch repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>07 // FOUNDATION UTILITIES</code> &nbsp;·&nbsp; <code>BUILT</code></sub>
-      <h4><a href="https://ujas-gohil-cyber-security.me">PYTHON PORT SCANNER &amp; PASSWORD ANALYZER</a></h4>
-      <p>Foundational security utilities documented on the portfolio portal to master sockets, threading, and credential security mechanics from scratch.</p>
-      <ul>
-        <li>Multithreaded TCP/UDP port &amp; banner scanning</li>
-        <li>Entropy-based password scoring &amp; pattern checks</li>
-        <li>Actionable CLI output over generic indicators</li>
-      </ul>
-      <p><code>Python</code> <code>Sockets</code> <code>Threading</code> <code>Entropy</code></p>
-      <a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories"><img src="https://img.shields.io/badge/ARCHIVE-ALL%20REPOSITORIES-0D1117?style=flat-square&logo=github&logoColor=0D1117&labelColor=F59E0B" alt="Browse all repositories on GitHub" /></a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<details>
-<summary><strong>02 // MINI IDS — TECHNICAL BREAKDOWN</strong></summary>
-
-<br/>
-
-- **Problem Addressed:** Enterprise IDS platforms are heavy and opaque for learners; Mini IDS exposes packet inspection and signature matching in readable Python.
-- **Verified Capabilities:** Live packet capture across TCP, UDP, and ICMP; rule-based anomaly detection; real-time terminal alerting.
-- **Technology Stack:** Python, Scapy, Network Protocols.
-- **Status:** `CURRENTLY DEVELOPING` — active iteration on detection rules and telemetry clarity.
-- **Source:** [github.com/Ujas-Gohil-Cyber-Security/mini-ids](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids)
-
-</details>
-
-<details>
-<summary><strong>03 // ADVANCED WEB SECURITY SCANNER — TECHNICAL BREAKDOWN</strong></summary>
-
-<br/>
-
-- **Problem Addressed:** Manual web auditing for recurring OWASP-class issues is repetitive and prone to oversight.
-- **Verified Capabilities:** Crawls target web surfaces, audits missing HTTP security headers and insecure form configurations, probes for reflected XSS entry points, and outputs readable findings.
-- **Technology Stack:** Python, Requests, BeautifulSoup, OWASP Top 10 principles.
-- **Status:** `BUILT` (Live web demo planned on portfolio).
-- **Source:** [github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner)
-
-</details>
-
-<details>
-<summary><strong>04 // ADVANCED RECON TOOL — TECHNICAL BREAKDOWN</strong></summary>
-
-<br/>
-
-- **Problem Addressed:** Consolidating early-stage target enumeration and port discovery into a single scriptable Python workflow.
-- **Verified Capabilities:** Automated reconnaissance routines spanning port scanning and web/infosec surface discovery.
-- **Technology Stack:** Python, Networking, Automation.
-- **Status:** `BUILT`
-- **Source:** [github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool)
-
-</details>
-
-<details>
-<summary><strong>05 &amp; 06 // ADVANCED PACKET SNIFFER &amp; CYBERWATCH — TRAFFIC VISIBILITY SUITE</strong></summary>
-
-<br/>
-
-- **Advanced Packet Sniffer:** Focuses on packet-level capture and protocol inspection for understanding what crosses the network interface. ([Repository](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer))
-- **CyberWatch:** Focuses on host-level real-time TCP connection monitoring, suspicious port warnings, and a live operational view. ([Repository](https://github.com/Ujas-Gohil-Cyber-Security/cyberwatch))
-- **Combined Purpose:** Pairing wire-level packet inspection with real-time socket/connection monitoring creates a foundation for defensive traffic intelligence.
-
-</details>
-
----
-
-<sub><code>SECTION 03 // EMERGING THREAT RESEARCH</code></sub>
-
-## AI SECURITY
-
-As organizations connect autonomous AI agents to terminals, APIs, and internal data, the security boundary shifts from static code execution to **runtime intent and tool governance**. My primary research interest in this space—anchored by [**AgentGuard V3**](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3)—explores how defensive engineering principles apply to AI-driven systems.
+</td></tr></table>
 
 ```mermaid
-flowchart LR
-    A[Untrusted Input / Context] --> B[AI Agent Reasoning]
-    B --> C{Zero-Trust Governance Layer}
-    C -->|Policy Violation / High Risk| D[Block or Escalate]
-    C -->|Verified & Least-Privilege| E[Authorized Tool Execution]
-    D --> F[Audit & Telemetry Log]
-    E --> F
+flowchart TD
+    A([Agent tool call]) --> B[Policy rules and risk score]
+    B --> C{Verdict}
+    C -->|score below 40| G[GREEN: run]
+    C -->|score 40 to 74| Y[YELLOW: run and warn]
+    C -->|score 75+ or violation| R[RED: hold]
+    R --> H([Human approves or rejects])
+    classDef g fill:#0d1117,stroke:#00e599,stroke-width:2px,color:#e6edf3
+    classDef y fill:#0d1117,stroke:#ffb000,stroke-width:2px,color:#e6edf3
+    classDef r fill:#0d1117,stroke:#ff6b6b,stroke-width:2px,color:#e6edf3
+    class G g
+    class Y y
+    class R r
 ```
 
-<sub><em>Conceptual zero-trust control model guiding my AI security exploration and AgentGuard V3 architecture.</em></sub>
+<details>
+<summary><code>01 // OPEN THE AGENTGUARD ARCHITECTURE FILE</code></summary>
+<br>
 
-| Research Dimension | Focus Area | Stage |
-| :--- | :--- | :--- |
-| **Agent Governance** | Separating model reasoning from direct, unverified tool execution | `CURRENTLY DEVELOPING` |
-| **Zero-Trust Boundaries** | Applying least-privilege verification to every action request | `CURRENTLY DEVELOPING` |
-| **Prompt-to-Action Risk** | Studying how untrusted inputs influence downstream tool behavior | `EXPLORING` |
-| **Defensive Telemetry** | Designing structured audit records for post-incident review | `EXPLORING` |
+| Component | Role |
+|---|---|
+| [Proxy API](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/blob/main/backend/api/routers/proxy.py) | Receives each tool request and enforces the verdict |
+| [Policy engine](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/blob/main/backend/engines/policy_engine.py) | Rules for filesystem changes, destructive queries and privileged commands |
+| [Risk engine](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/blob/main/backend/engines/risk_engine.py) | Heuristic 0 to 100 score with MITRE ATT&CK and OWASP LLM tags |
+| [Decision engine](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/blob/main/backend/engines/decision_engine.py) | Turns violations and score into GREEN, YELLOW or RED |
+| [Dashboard](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/tree/main/dashboard) | KPIs, incident queue and logs |
+| [Simulator](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/blob/main/simulator/agent_sim.py) | Generates sample agent traffic |
 
----
+</details>
 
-<sub><code>SECTION 04 // CAPABILITY ARCHITECTURE</code></sub>
+<table width="100%"><tr><td>
 
-## DOMAIN MAP
+<sub><code>FILE 02</code> &nbsp; <b>RECONNAISSANCE</b> &nbsp; <code>STATUS: BUILT</code></sub>
 
-| Security Domain | Practical Focus | Associated Projects | Stage |
-| :--- | :--- | :--- | :--- |
-| **AI Security** | Agent governance, zero-trust control design, security automation | [AgentGuard V3](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3) | `CURRENTLY DEVELOPING` |
-| **Network Defense & Monitoring** | Signature-based IDS, real-time TCP visibility, suspicious port detection | [Mini IDS](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids), [CyberWatch](https://github.com/Ujas-Gohil-Cyber-Security/cyberwatch) | `BUILT` / `DEVELOPING` |
-| **Traffic Intelligence** | Live packet capture, TCP/UDP/ICMP header analysis, socket mechanics | [Advanced Packet Sniffer](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer) | `BUILT` |
-| **Web Application Security** | OWASP Top 10 auditing, HTTP security headers, reflected XSS checks | [Advanced Web Security Scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner) | `BUILT` |
-| **Reconnaissance & Automation** | Multithreaded scanning, service/banner discovery, CLI automation | [Advanced Recon Tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool) | `BUILT` |
-| **Enterprise & Cloud Horizons** | Containerized labs, Active Directory attack surfaces, cloud & malware fundamentals | Active study & lab work | `EXPLORING` / `FUTURE` |
+### [Advanced Recon Tool ↗](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool)
 
----
+Takes a single domain name and builds a picture of what it exposes to the internet, from its DNS records and certificate to its open ports.
 
-<sub><code>SECTION 05 // VERIFIED ARSENAL</code></sub>
+- DNS records, WHOIS data and TLS certificate details
+- Scored audit of nine security headers, plus technology fingerprinting
+- Threaded TCP connect scan of 19 common ports, with JSON and text reports
 
-## TECH STACK
+<sub><b>STACK</b> &nbsp; Python · Requests · dnspython · python-whois · Rich · <code>socket</code> · <code>ssl</code></sub>
 
-<sub>Every badge below links to official documentation and reflects verified usage across my repositories or active study environment.</sub>
+<details>
+<summary><code>02 // VIEW A HEADER AUDIT</code></summary>
+<br>
 
-**Programming**
-<br/>
-<a href="https://docs.python.org/3/" target="_blank"><img src="https://img.shields.io/badge/PYTHON-CORE%20LANGUAGE-0D1117?style=flat-square&logo=python&logoColor=0D1117&labelColor=00FF9C" alt="Python Documentation" /></a>
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/blob/main/screenshots/security.png"><img src="https://raw.githubusercontent.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/main/screenshots/security.png" width="100%" alt="Output of the recon tool security header audit, listing each header with status and severity"></a>
 
-**Cybersecurity**
-<br/>
-<a href="https://owasp.org/www-project-top-ten/" target="_blank"><img src="https://img.shields.io/badge/OWASP-TOP%2010-0D1117?style=flat-square&logo=owasp&logoColor=0D1117&labelColor=00E5FF" alt="OWASP Top 10 Documentation" /></a>
-<a href="https://portswigger.net/burp/documentation" target="_blank"><img src="https://img.shields.io/badge/BURP%20SUITE-WEB%20TESTING-0D1117?style=flat-square&logo=burpsuite&logoColor=0D1117&labelColor=F59E0B" alt="Burp Suite Documentation" /></a>
+More captures: [port scan](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/blob/main/screenshots/ports.png) · [recon run](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/blob/main/screenshots/recon.png) · [sample report](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/tree/main/reports)
 
-**Networking**
-<br/>
-<a href="https://scapy.readthedocs.io/" target="_blank"><img src="https://img.shields.io/badge/SCAPY-PACKET%20ENGINE-0D1117?style=flat-square&labelColor=00E5FF" alt="Scapy Documentation" /></a>
-<a href="https://docs.python.org/3/library/socket.html" target="_blank"><img src="https://img.shields.io/badge/SOCKETS-TCP%20%2F%20UDP%20%2F%20ICMP-0D1117?style=flat-square&labelColor=00E5FF" alt="Python Socket Documentation" /></a>
+</details>
 
-**Defensive Security**
-<br/>
-<a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids" target="_blank"><img src="https://img.shields.io/badge/IDS-SIGNATURE%20DETECTION-0D1117?style=flat-square&labelColor=00FF9C" alt="Mini IDS Repository" /></a>
-<a href="https://github.com/Ujas-Gohil-Cyber-Security/cyberwatch" target="_blank"><img src="https://img.shields.io/badge/MONITORING-REALTIME%20TCP-0D1117?style=flat-square&labelColor=00FF9C" alt="CyberWatch Repository" /></a>
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20RECON%20TOOL-22D3EE?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" height="28" alt="Open the RECON TOOL repository"></a>
 
-**Development & Systems**
-<br/>
-<a href="https://www.kernel.org/doc/html/latest/" target="_blank"><img src="https://img.shields.io/badge/LINUX-DAILY%20DRIVER-0D1117?style=flat-square&logo=linux&logoColor=0D1117&labelColor=00E5FF" alt="Linux Documentation" /></a>
-<a href="https://git-scm.com/doc" target="_blank"><img src="https://img.shields.io/badge/GIT-VERSION%20CONTROL-0D1117?style=flat-square&logo=git&logoColor=0D1117&labelColor=F59E0B" alt="Git Documentation" /></a>
-<a href="https://requests.readthedocs.io/" target="_blank"><img src="https://img.shields.io/badge/REQUESTS-HTTP%20CLIENT-0D1117?style=flat-square&labelColor=161B22" alt="Python Requests Documentation" /></a>
-<a href="https://www.crummy.com/software/BeautifulSoup/bs4/doc/" target="_blank"><img src="https://img.shields.io/badge/BEAUTIFULSOUP-HTML%20PARSING-0D1117?style=flat-square&labelColor=161B22" alt="BeautifulSoup Documentation" /></a>
-<a href="https://docs.docker.com/" target="_blank"><img src="https://img.shields.io/badge/DOCKER-EXPLORING-0D1117?style=flat-square&logo=docker&logoColor=0D1117&labelColor=8B949E" alt="Docker Documentation (Currently Exploring)" /></a>
+</td></tr></table>
 
-**AI & Automation**
-<br/>
-<a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3" target="_blank"><img src="https://img.shields.io/badge/AI%20SECURITY-AGENT%20GOVERNANCE-0D1117?style=flat-square&labelColor=00FF9C" alt="AgentGuard V3 AI Security" /></a>
-<a href="https://github.com/Ujas-Gohil-Cyber-Security" target="_blank"><img src="https://img.shields.io/badge/AUTOMATION-PYTHON%20TOOLING-0D1117?style=flat-square&labelColor=00E5FF" alt="Python Security Automation Repositories" /></a>
+<table width="100%"><tr><td>
 
----
+<sub><code>FILE 03</code> &nbsp; <b>NETWORK DEFENSE</b> &nbsp; <code>STATUS: IN DEVELOPMENT</code></sub>
 
-<sub><code>SECTION 06 // DOCTRINE</code></sub>
+### [Mini IDS ↗](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids)
 
-## ENGINEERING PRINCIPLES
+My study of how intrusion detection rules work, built as a multi-threaded pipeline that passes captured packets to a detection engine and dashboard.
 
-1. **Build to Understand.** Reading about port scanners, packet sniffers, or IDS engines is not enough—implementing them exposes the real edge cases in sockets, concurrency, and protocol state.
-2. **Offense Informs Defense.** Understanding reconnaissance and web attack vectors directly sharpens how defensive detection rules and zero-trust boundaries are designed.
-3. **Actionable Signal Over Noise.** Whether scoring password entropy or reporting missing HTTP security headers, security tools should deliver clear, human-readable remediation context.
-4. **Verify Before Trusting.** In both network monitoring and AI agent workflows, every connection and action should be inspected against explicit policy rather than assumed safe.
-5. **Document in Public.** Publishing code, architecture notes, and iterations transparently builds real engineering accountability.
+- Port scan rule: 10+ destination ports from one source in 30 seconds
+- Ping sweep rule: 15+ echo requests from one source in 30 seconds
+- Rich terminal dashboard, with alerts logged as JSON and text
 
----
+<sub><b>STACK</b> &nbsp; Python · Scapy · Rich · <code>threading</code> · <code>queue</code></sub>
 
-<sub><code>SECTION 07 // OPERATIONAL STATUS</code></sub>
+<details>
+<summary><code>03 // TRACE THE DETECTION PIPELINE</code></summary>
+<br>
 
-## CURRENT OPERATIONS
+```mermaid
+flowchart TD
+    A[Capture thread] --> B[Packet queue]
+    B --> C[Detection thread]
+    C --> D[Alert queue]
+    D --> E[Dashboard and alert logs]
+```
 
-| Classification | Active Scope |
-| :--- | :--- |
-| **`BUILT`** | Advanced Web Security Scanner · Advanced Recon Tool · Advanced Packet Sniffer · CyberWatch · Python Port Scanner · Password Strength Checker |
-| **`CURRENTLY DEVELOPING`** | **AgentGuard V3** (AI agent governance & zero-trust design) · **Mini IDS** (lightweight Python/Scapy signature-based detection) |
-| **`EXPLORING`** | Linux systems engineering · Deep TCP/IP packet analysis · OWASP Top 10 secure design · Burp Suite manual & automated testing · Docker lab containerization · Active Directory attack surfaces |
-| **`FUTURE INTERESTS`** | Cloud Security (AWS-style infrastructure) · Malware Analysis (static & dynamic fundamentals) · Future certification targets: CompTIA Security+, CEH, and OSCP *(planned goals, not yet earned)* |
+**Open work:** live capture currently stops after one second and needs a continuous loop. Traffic spike detection is written but not yet wired in.
 
----
+</details>
 
-<sub><code>SECTION 08 // TELEMETRY</code></sub>
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20MINI%20IDS-22D3EE?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" height="28" alt="Open the MINI IDS repository"></a>
 
-## GITHUB INTELLIGENCE
+</td></tr></table>
+
+<table width="100%"><tr><td>
+
+<sub><code>FILE 04</code> &nbsp; <b>TRAFFIC INTELLIGENCE</b> &nbsp; <code>STATUS: BUILT</code></sub>
+
+### [Advanced Packet Sniffer ↗](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer)
+
+Shows what is moving across a network interface, packet by packet, so that protocols, endpoints and connection attempts can be read in the terminal.
+
+- Labels TCP, UDP, ICMP, DNS and port 80 traffic
+- Shows addresses, ports, length and TCP flags, and marks SYN packets
+- Writes a packet log and prints protocol counts on exit
+
+<sub><b>STACK</b> &nbsp; Python · Scapy · Colorama</sub>
+
+<details>
+<summary><code>04 // VIEW CAPTURE OUTPUT</code></summary>
+<br>
+
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer/blob/main/screenshots/code-output.png"><img src="https://raw.githubusercontent.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer/main/screenshots/code-output.png" width="100%" alt="Packet sniffer terminal output showing captured packets with source, destination and length"></a>
+
+**Noise filtering:** loopback traffic, TCP port 443 and ports 1900, 5353 and 5355 are skipped.
+
+</details>
+
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20PACKET%20SNIFFER-22D3EE?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" height="28" alt="Open the PACKET SNIFFER repository"></a>
+
+</td></tr></table>
+
+<table width="100%"><tr><td>
+
+<sub><code>FILE 05</code> &nbsp; <b>WEB SECURITY</b> &nbsp; <code>STATUS: EARLY PROTOTYPE</code></sub>
+
+### [Advanced Web Security Scanner ↗](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner)
+
+A small crawler that makes a first pass over a website for common weaknesses, then records what it found so that each lead can be checked by hand.
+
+- Reflected XSS and error-based SQL injection probes
+- Checks for CSP, HSTS and X-Frame-Options
+- Follows a few links under the target URL and writes a JSON report
+
+<sub><b>STACK</b> &nbsp; Python · Requests · Beautiful Soup</sub>
+
+<details>
+<summary><code>05 // READ THE LIMITS</code></summary>
+<br>
+
+Probes use fixed query parameters (<code>q</code> and <code>id</code>) and simple text matching, so false positives and misses are expected. Treat each result as a lead to verify by hand.
+
+</details>
+
+<a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner"><img src="https://img.shields.io/badge/REPOSITORY-OPEN%20WEB%20SCANNER-22D3EE?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" height="28" alt="Open the WEB SCANNER repository"></a>
+
+</td></tr></table>
+
+> **Rules of engagement:** run these tools only against systems you own or have written permission to test.
+
+<p align="right"><a href="#top">Back to navigation</a></p>
+
+<a name="ai-security"></a>
+
+## `03` AI security intelligence
+
+**The question behind AgentGuard:** when software can act on its own, who checks the action before it happens?
+
+| Idea | Implemented today | Not there yet |
+|---|---|---|
+| **Mediation** | Requests sent to the proxy get a verdict and an audit entry | Authenticating the calling agent |
+| **Least agency** | Three tool types have policy rules | Deny by default for unknown tools |
+| **Prompt injection** | Match on two known phrases | Broader detection |
+| **Human oversight** | RED requests wait for approve or reject | Hardened reviewer accounts |
+| **Execution** | Simulated tool responses | Real tool connectors |
+
+<p align="right"><a href="#top">Back to navigation</a></p>
+
+## Cybersecurity domain map
+
+| Domain | Evidence in code |
+|---|---|
+| **AI security** | AgentGuard V3 |
+| **Defensive security** | Mini IDS, AgentGuard V3 |
+| **Network security** | Packet Sniffer, Mini IDS, Recon Tool |
+| **Web application security** | Web Security Scanner, Recon Tool |
+| **Reconnaissance and testing** | Recon Tool, Web Security Scanner |
+
+<a name="tech-stack"></a>
+
+## `04` Technical arsenal
+
+Used in the projects above. This is what I have built with, not a claim of mastery. Each badge opens its documentation.
+
+**Programming**<br>
+<a href="https://docs.python.org/3/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python documentation"></a>
+
+**Cybersecurity references**<br>
+<a href="https://attack.mitre.org/"><img src="https://img.shields.io/badge/MITRE%20ATT%26CK-B45309?style=flat-square" alt="MITRE ATT&CK documentation"></a> <a href="https://genai.owasp.org/llm-top-10/"><img src="https://img.shields.io/badge/OWASP%20LLM%20Top%2010-B45309?style=flat-square&logo=owasp&logoColor=white" alt="OWASP LLM Top 10 documentation"></a>
+
+**Networking**<br>
+<a href="https://scapy.readthedocs.io/"><img src="https://img.shields.io/badge/Scapy-0E7490?style=flat-square" alt="Scapy documentation"></a> <a href="https://docs.python.org/3/library/socket.html"><img src="https://img.shields.io/badge/socket-0E7490?style=flat-square" alt="socket documentation"></a> <a href="https://docs.python.org/3/library/ssl.html"><img src="https://img.shields.io/badge/ssl-0E7490?style=flat-square" alt="ssl documentation"></a> <a href="https://dnspython.readthedocs.io/"><img src="https://img.shields.io/badge/dnspython-0E7490?style=flat-square" alt="dnspython documentation"></a>
+
+**Defensive security**<br>
+Threshold-based detection · policy enforcement · audit logging · human review
+
+**Development**<br>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-047857?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI documentation"></a> <a href="https://docs.pydantic.dev/"><img src="https://img.shields.io/badge/Pydantic-047857?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic documentation"></a> <a href="https://docs.sqlalchemy.org/"><img src="https://img.shields.io/badge/SQLAlchemy-047857?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy documentation"></a> <a href="https://www.sqlite.org/docs.html"><img src="https://img.shields.io/badge/SQLite-047857?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite documentation"></a> <a href="https://docs.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-047857?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit documentation"></a> <a href="https://docs.docker.com/"><img src="https://img.shields.io/badge/Docker-047857?style=flat-square&logo=docker&logoColor=white" alt="Docker documentation"></a> <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-047857?style=flat-square&logo=git&logoColor=white" alt="Git documentation"></a>
+
+**Automation and web tooling**<br>
+<a href="https://requests.readthedocs.io/"><img src="https://img.shields.io/badge/Requests-4B5563?style=flat-square" alt="Requests documentation"></a> <a href="https://www.crummy.com/software/BeautifulSoup/bs4/doc/"><img src="https://img.shields.io/badge/Beautiful%20Soup-4B5563?style=flat-square" alt="Beautiful Soup documentation"></a> <a href="https://www.python-httpx.org/"><img src="https://img.shields.io/badge/HTTPX-4B5563?style=flat-square" alt="HTTPX documentation"></a> <a href="https://docs.python.org/3/library/asyncio.html"><img src="https://img.shields.io/badge/asyncio-4B5563?style=flat-square" alt="asyncio documentation"></a> <a href="https://rich.readthedocs.io/"><img src="https://img.shields.io/badge/Rich-4B5563?style=flat-square" alt="Rich documentation"></a>
+
+## Engineering principles
+
+| Principle | In practice |
+|---|---|
+| **Verify before trusting** | A tool that says "safe" has to earn it |
+| **Understand before automating** | Learn the protocol, then script it |
+| **Test assumptions** | Run it, break it, read what happened |
+| **Document the limits** | Say what a tool cannot do |
+
+## Current operations
+
+| State | Work |
+|---|---|
+| ■ **BUILT** | Agent action gating, domain recon, packet display, web probes |
+| ◧ **IN DEVELOPMENT** | Mini IDS continuous capture |
+| ◇ **EXPLORING** | AI agent security, network defense |
+| ○ **FUTURE** | Agent authentication, automated tests, PCAP export, subdomain enumeration |
+
+<p align="right"><a href="#top">Back to navigation</a></p>
+
+<a name="research-log"></a>
+
+## `05` Research and development log
+
+First published to GitHub, newest first.
+
+| 2026 | Entry | Question explored |
+|---|---|---|
+| **30 Jun** | [AgentGuard V3](https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/commits/main) | Can an agent's action be checked first? |
+| **18 May** | [Mini IDS](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids/commits/main) | What does a scan look like to a defender? |
+| **11 May** | [Recon Tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/commits/main) | What does a domain reveal? |
+| **10 May** | [Packet Sniffer](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer/commits/main) | What is on the wire? |
+| **05 May** | [Web Scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner/commits/main) | Which web flaws can a script spot? |
+
+<a name="github-intel"></a>
+
+## `06` GitHub intelligence
+
+Live last-commit dates. Select one to open that repository's history.
+
+| Repository | Latest activity |
+|---|---|
+| AgentGuard V3 | <a href="https://github.com/Ujas-Gohil-Cyber-Security/AgentGuard-V3/commits/main"><img src="https://img.shields.io/github/last-commit/Ujas-Gohil-Cyber-Security/AgentGuard-V3?style=flat-square&labelColor=0D1117&color=22D3EE&label=last%20commit" alt="AgentGuard V3 commit history"></a> |
+| Mini IDS | <a href="https://github.com/Ujas-Gohil-Cyber-Security/mini-ids/commits/main"><img src="https://img.shields.io/github/last-commit/Ujas-Gohil-Cyber-Security/mini-ids?style=flat-square&labelColor=0D1117&color=22D3EE&label=last%20commit" alt="Mini IDS commit history"></a> |
+| Recon Tool | <a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool/commits/main"><img src="https://img.shields.io/github/last-commit/Ujas-Gohil-Cyber-Security/advanced-recon-tool?style=flat-square&labelColor=0D1117&color=22D3EE&label=last%20commit" alt="Recon Tool commit history"></a> |
+| Packet Sniffer | <a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer/commits/main"><img src="https://img.shields.io/github/last-commit/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer?style=flat-square&labelColor=0D1117&color=22D3EE&label=last%20commit" alt="Packet Sniffer commit history"></a> |
+| Web Scanner | <a href="https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner/commits/main"><img src="https://img.shields.io/github/last-commit/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner?style=flat-square&labelColor=0D1117&color=22D3EE&label=last%20commit" alt="Web Scanner commit history"></a> |
+
+[View all repositories](https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories) · [View contribution calendar](https://github.com/Ujas-Gohil-Cyber-Security)
+
+<p align="right"><a href="#top">Back to navigation</a></p>
+
+<a name="connect"></a>
+
+## `07` Secure connection
 
 <div align="center">
 
-<a href="https://github.com/Ujas-Gohil-Cyber-Security" target="_blank">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ujas-Gohil-Cyber-Security&show_icons=true&bg_color=00000000&title_color=00E5FF&text_color=8B949E&icon_color=00FF9C&border_color=30363D&hide_rank=true" alt="Ujas Gohil GitHub Profile Statistics — click to view live GitHub profile" />
-</a>
-&nbsp;
-<a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories" target="_blank">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ujas-Gohil-Cyber-Security&layout=compact&bg_color=00000000&title_color=00E5FF&text_color=8B949E&border_color=30363D" alt="Ujas Gohil Most Used Languages — click to view repositories" />
-</a>
+Interested in network defense, security tooling or AI agent safety? Let's compare notes.
 
-<br/>
+<a href="https://ujas-gohil-cyber-security.me"><img src="https://img.shields.io/badge/WEBSITE-OPEN%20PORTFOLIO-00E599?style=for-the-badge&labelColor=0D1117&logo=googlechrome&logoColor=white" alt="Open portfolio website"></a>
+<a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-BROWSE%20CODE-22D3EE?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Browse GitHub repositories"></a>
+<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FFB000?style=for-the-badge&labelColor=0D1117" alt="Connect on LinkedIn"></a>
 
-<sub><em>Dynamic telemetry is optional—all repositories can be inspected directly via the <a href="https://github.com/Ujas-Gohil-Cyber-Security?tab=repositories">GitHub Repository Index</a>.</em></sub>
+---
+
+<code>GHOST PROTOCOL</code> &nbsp; <b>Think like an attacker. Build like a defender.</b>
+
+<a href="#top">Back to navigation</a>
 
 </div>
-
----
-
-<sub><code>SECTION 09 // CHRONOLOGY</code></sub>
-
-## RESEARCH LOG
-
-| Period | Milestone | Focus |
-| :--- | :--- | :--- |
-| **2024** | Foundation Phase | Started Diploma in Information Technology and began programming in Python. |
-| **2025** | Applied Transition | Completed a Python Development Internship, transitioned into Cybersecurity, and completed an Ethical Hacking & Cybersecurity Internship. |
-| **2025 – Present** | Security Tool Engineering | Built and published practical Python tools covering reconnaissance, web vulnerability auditing, packet capture, TCP monitoring, and lightweight intrusion detection. |
-| **Current Track** | AI Security & Degree Preparation | Preparing for degree admission while expanding **Mini IDS** and advancing **AgentGuard V3** for AI agent security research. |
-| **Next Horizon** | Defensive Engineering | Deepening enterprise security labs (Active Directory, Docker, Cloud Security, Malware Analysis) toward becoming a Cybersecurity Engineer. |
-
----
-
-<sub><code>SECTION 10 // COMMS</code></sub>
-
-## CONNECT
-
-<div align="center">
-
-Open to cybersecurity engineering discussions, open-source collaboration, and student/junior security opportunities.
-
-<br/>
-
-<a href="https://ujas-gohil-cyber-security.me" target="_blank"><img src="https://img.shields.io/badge/WEBSITE-UJAS--GOHIL--CYBER--SECURITY.ME-0D1117?style=for-the-badge&labelColor=00FF9C" alt="Visit Personal Website" /></a>
-&nbsp;
-<a href="https://github.com/Ujas-Gohil-Cyber-Security" target="_blank"><img src="https://img.shields.io/badge/GITHUB-UJAS--GOHIL--CYBER--SECURITY-0D1117?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=00E5FF" alt="Visit GitHub Profile" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/ujasgohil-cybersecurity/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-UJASGOHIL--CYBERSECURITY-0D1117?style=for-the-badge&labelColor=F59E0B" alt="Connect on LinkedIn" /></a>
-
-<br/><br/>
-
-<a href="#ghost-protocol"><img src="https://img.shields.io/badge/RETURN-TOP%20OF%20DOSSIER-161B22?style=flat-square&labelColor=8B949E" alt="Return to top of README" /></a>
-
-<br/>
-
-<sub><code>GHOST PROTOCOL</code> &nbsp;//&nbsp; <code>UJAS GOHIL</code> &nbsp;//&nbsp; <code>THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.</code></sub>
-
-</div>\
