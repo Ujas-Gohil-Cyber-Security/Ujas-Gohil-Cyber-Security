@@ -1,244 +1,136 @@
 <div align="center">
 
-# `UJAS GOHIL`
+# 👨‍💻 YOUR NAME
 
-### `Cybersecurity Student | Python Developer`
+### Cybersecurity Student | Security Researcher | AI Enthusiast
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║              INITIALIZING SECURE CONNECTION                 ║
-║                  USER: UJAS-GOHIL                            ║
-║                  STATUS: ONLINE                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Exploring+Cybersecurity;Building+Security+Tools;Automating+Security+with+AI;Learning+%7C+Building+%7C+Securing" />
 
-</div>
+<br>
 
-<table>
-<tr>
-<td width="40%" valign="middle" align="center">
-
-### `./profile --portrait`
-
-<pre>
-@@@@@@@@@@@@%##########%@@@@@@@@@@@@
-@@@@@@@@@@##%@@@@@@@@@%%##@@@@@@@@@@
-@@@@@@@@##%@@@@@@@@@@@@@@%##@@@@@@@@
-@@@@@@%#%@@@@@@@@@@@@@@@@@@%#@@@@@@@
-@@@@@%*%%%%%%%%%%%%%@%%@@@@@%#%@@@@@
-@@@@%*%%%%%%%%%%%%%%%%%%@@@@@@#%@@@@
-@@@%#%%%%%%%%@@%%%%%%@@%@@@@@@@#@@@@
-@@@#@%%%%%%%@@@%%@@@@@@@%@@@@@@%#@@@
-@@#%@%%%%%%@@@@%%%#@@%%@@@@@@@@@#%@@
-@@#@@%%%%%%%@@*==:.:=*%@@@@@@@@@@#@@
-@#%@@%%%%%%%@*-.     :#@@@@@@@@@@%%@
-@#@@@%%%%%%#@+.      :%%%@@@@@@@@@#@
-%%@@@%%%%%#+#*=:    ..+%%@@@@@@@@@#%
-#%##%%%%%%*-*%@+=:+===:#%@@@@@@@@@%#
-*%**%%##%##*#@@@*-@@@%:.+@@@@@@@@@@#
-*%**%%#%=.:=*@@@-.@@@#-:*@@@@@@@@@@#
-##+*%%%%+---+**+. =**--:%@@@@@@@@@@#
-*%%@@@@@@%%##+.:-:.  :=:*@%###%%%@%*
-#%#%@@@@@@@%%#=*+==:.=#*#@@%%%%%%%%+
-*=.+%@@@@@@@@%*=-:--=*%%@@@@@@@@@%#*
-+- :#%@@@@@@@%%=--.-+*@@@%@%%##***++
-+-:=*%@@@@@@%%##=-=*+=***+**-.     =
-*+++*%%%@@@@%%+=***=.==            *
-%**##%@@@@@@%%=:.::. -%            %
-@*%%%%%@@@@%%#+.     :%- =.       -@
-@##%##%@@%%###*.     :#%**= .::..:#@
-@@*%#%%%%%%%%##-     :#%%%%#+#*  +@@
-@@##%%%%#%%%#%#*     .*%%%%%%%*-=#%@
-@@@*%%%%%%%%#%##-    :#%%%%%%%##@%%%
-@@@%*%%%%%%%#%##-    =@%%%%%%%#%##%%
-@@@@%*%%%%%%%%%##-   .#%%%%%%%*%%*%%
-@@@@@%*%%%%%%%%###+  =%%%%%%#*%%%%%@
-@@@@@@%*#%%%%%%###%*-#%%%%%#*@@@%%@@
-@@@@@@@@##%%%%%%##*###%%%#*#@@@@@@@@
-@@@@@@@@@@###%%%%#########@@@@@@@@@@
-@@@@@@@@@@@@%#**#*+***#%@@@@@@@@@@@@
-</pre>
-
-`[ ASCII PORTRAIT GENERATED FROM MY PHOTO ]`
-
-</td>
-<td width="60%" valign="top">
-
-### `andrew@ujas:~$ neofetch`
-
-```yaml
-User:        Ujas Gohil
-Role:        Cybersecurity Student
-Focus:       Security Research
-OS:          Linux / Kali Linux
-Languages:   Python, JavaScript
-Interests:   Network Security
-              Web Security
-              Security Automation
-Environment: VS Code, Git, Linux
-```
-
-### `./current_mission`
-
-> Learning cybersecurity by building practical tools, exploring network protocols, and understanding how security systems work.
-
-**Current Focus**
-
-- Python security automation
-- Network traffic analysis
-- DNS and SSL/TLS inspection
-- Web application security
-- Linux and networking fundamentals
-
-</td>
-</tr>
-</table>
-
----
-
-## `01 // SYSTEM PROFILE`
-
-```python
-class UjasGohil:
-    def __init__(self):
-        self.role = "Cybersecurity Student"
-        self.language = ["Python", "JavaScript"]
-        self.interests = [
-            "Network Security",
-            "Web Security",
-            "Security Automation",
-            "Linux"
-        ]
-
-    def current_goal(self):
-        return "Build practical cybersecurity projects"
-
-    def philosophy(self):
-        return "Learn. Build. Test. Improve."
-```
-
----
-
-## `02 // TECH STACK`
-
-<div align="center">
-
-**Programming & Scripting**
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF9C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00FF9C)
-![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF9C)
-
-**Cybersecurity & Networking**
-
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF9C)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF9C)
-![Scapy](https://img.shields.io/badge/Scapy-0D1117?style=for-the-badge&logo=python&logoColor=00FF9C)
-![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF9C)
-![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=nmap&logoColor=00FF9C)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00FF9C)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00FF9C)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github)](YOUR_GITHUB_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 </div>
 
 ---
 
-## `03 // FEATURED PROJECTS`
+## 🧠 About Me
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Hey! I'm **YOUR NAME**, a cybersecurity student passionate
+about understanding how systems work, identifying security
+weaknesses, and building tools to make digital environments safer.
 
-### [Advanced Packet Sniffer](https://github.com/Ujas-Gohil-Cyber-Security/advanced-packet-sniffer)
+- 🔐 Exploring cybersecurity and ethical hacking.
+- 🛠️ Building practical security projects.
+- 🤖 Exploring AI-powered security automation.
+- 🌐 Interested in network and web application security.
+- 📚 Continuously learning and experimenting.
 
-Network traffic analysis and packet inspection.
-
-`Python` `Scapy` `Networking`
-
-</td>
-<td width="50%" valign="top">
-
-### [Advanced Recon Tool](https://github.com/Ujas-Gohil-Cyber-Security/advanced-recon-tool)
-
-DNS analysis, SSL inspection, and website reconnaissance.
-
-`Python` `DNS` `SSL/TLS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Advanced Web Security Scanner](https://github.com/Ujas-Gohil-Cyber-Security/advanced-web-security-scanner)
-
-Web security checks and vulnerability detection.
-
-`Python` `Web Security`
-
-</td>
-<td width="50%" valign="top">
-
-### [Mini IDS](https://github.com/Ujas-Gohil-Cyber-Security/mini-ids)
-
-A lightweight intrusion detection system project.
-
-`Python` `Network Security`
-
-</td>
-</tr>
-</table>
+**My philosophy:** Learn. Build. Break. Secure.
 
 ---
 
-## `04 // GITHUB ANALYTICS`
+## ⚔️ Security Arsenal
+
+### Cybersecurity
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat-square)
+
+### Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### AI & Automation
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Automation](https://img.shields.io/badge/Automation-00FF41?style=flat-square)
+
+### Development & Infrastructure
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+## 🚀 Featured Security Projects
+
+> A collection of my practical cybersecurity experiments,
+> tools, and research.
+
+| Project | Description | Technologies |
+|---|---|---|
+| Project 01 | [Project description] | Python |
+| Project 02 | [Project description] | Networking |
+| Project 03 | [Project description] | AI + Security |
+
+---
+
+## 🤖 AI Meets Cybersecurity
+
+Exploring how artificial intelligence can improve security workflows.
+
+- AI-assisted security analysis.
+- Automated security reporting.
+- Intelligent log analysis.
+- Security workflow automation.
+- AI-powered threat intelligence experiments.
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ujas-Gohil-Cyber-Security&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ujas-Gohil-Cyber-Security&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Top Languages"/>
-
-<br/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ujas-Gohil-Cyber-Security&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Ujas-Gohil-Cyber-Security&color=00FF9C&style=flat-square&label=PROFILE+VIEWS)
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" />
 
 </div>
 
 ---
 
-## `05 // CONNECT`
+## 🐍 Contribution Activity
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Code-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/Ujas-Gohil-Cyber-Security)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF9C)](https://linkedin.com/in/ujasgohil-cybersecurity)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0D1117?style=for-the-badge&logo=vercel&logoColor=00FF9C)](https://ujas-gohil-cyber-security.me/)
+![Snake animation](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
 ---
 
+## 🎯 Currently Learning
+
+- Web Application Security
+- Network Security
+- Vulnerability Assessment
+- Python for Security Automation
+- AI in Cybersecurity
+
+---
+
+## 📫 Let's Connect
+
+I'm always interested in connecting with cybersecurity enthusiasts,
+developers, and people building interesting security projects.
+
+- GitHub: YOUR_GITHUB_URL
+- LinkedIn: YOUR_LINKEDIN_URL
+- Email: YOUR_EMAIL
+
+---
+
 <div align="center">
 
-```text
-╔══════════════════════════════════════════════════════╗
-║  LEARN THE SYSTEM. UNDERSTAND THE WEAKNESS.         ║
-║  BUILD THE DEFENSE.                                  ║
-╚══════════════════════════════════════════════════════╝
-```
+### "Security is not a product, it's a process."
 
-**`[ SESSION STATUS: CONTINUOUS LEARNING ]`**
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00FF41&style=flat-square)
 
-<sub>Building skills, one project at a time.</sub>
+**Thanks for visiting my profile! 🔐**
 
 </div>
