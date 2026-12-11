@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-labelledby="gp-title gp-desc">
+  <title id="gp-title">GHOST PROTOCOL — Ujas Gohil Security Engineering Dossier</title>
+  <desc id="gp-desc">Dark architectural banner displaying Ujas Gohil, Cybersecurity Student specializing in Python Security, Network Security, and AI Security, with geometric zero-trust network topology.</desc>
+  <defs>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.35" />
+    </pattern>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F14" />
+      <stop offset="100%" stop-color="#0F151E" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="4" y="4" width="1192" height="312" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="4" y="4" width="1192" height="312" rx="14" fill="url(#dotGrid)" />
+
+  
+  <rect x="52" y="4" width="150" height="3" fill="#00E599" />
+  <rect x="210" y="4" width="48" height="3" fill="#38BDF8" />
+  <rect x="266" y="4" width="16" height="3" fill="#F59E0B" />
+
+  
+  <g stroke="#334155" stroke-width="1.2" opacity="0.85">
+    <path d="M22 28 H34 M28 22 V34" />
+    <path d="M1166 28 H1178 M1172 22 V34" />
+    <path d="M22 292 H34 M28 286 V298" />
+    <path d="M1166 292 H1178 M1172 286 V298" />
+  </g>
+
+  
+  <circle cx="58" cy="48" r="8" fill="#00E599" opacity="0.18" />
+  <circle cx="58" cy="48" r="3.5" fill="#00E599" />
+  <text x="76" y="52" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.2">GP-01 // SECURITY ENGINEERING DOSSIER</text>
+  <text x="1146" y="52" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">BASE: AHMEDABAD, IN</text>
+  <line x1="52" y1="68" x2="1148" y2="68" stroke="#1E293B" stroke-width="1" />
+
+  
+  <text x="52" y="112" fill="#00E599" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="5.5">GHOST PROTOCOL</text>
+  <text x="50" y="170" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="3">UJAS GOHIL</text>
+  <text x="52" y="206" fill="#CBD5E1" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.4">Cybersecurity Student  ·  Python Security Development  ·  Network &amp; AI Security</text>
+
+  
+  <rect x="52" y="226" width="620" height="1.5" fill="url(#accentRule)" />
+
+  
+  <rect x="52" y="244" width="496" height="38" rx="6" fill="#111822" stroke="#1E293B" stroke-width="1" />
+  <rect x="52" y="244" width="4" height="38" rx="2" fill="#38BDF8" />
+  <text x="72" y="268" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.5">THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.</text>
+
+  
+  <g transform="translate(965, 186)">
+    
+    <circle cx="0" cy="0" r="128" fill="url(#nodeGlow)" />
+
+    
+    <circle cx="0" cy="0" r="96" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6" />
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#263241" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#00E599" stroke-width="1" stroke-dasharray="3 4" opacity="0.55" />
+
+    
+    <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="none" stroke="#334155" stroke-width="1" opacity="0.7" />
+
+    
+    <line x1="-118" y1="-44" x2="-22" y2="-8" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.7" />
+    <line x1="-108" y1="54" x2="-22" y2="10" stroke="#00E599" stroke-width="1.2" opacity="0.7" />
+    <line x1="22" y1="-10" x2="112" y2="-48" stroke="#00E599" stroke-width="1.2" opacity="0.8" />
+    <line x1="22" y1="8" x2="114" y2="44" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.75" />
+    <line x1="0" y1="-26" x2="0" y2="-78" stroke="#38BDF8" stroke-width="1.2" opacity="0.65" />
+    <line x1="0" y1="26" x2="0" y2="78" stroke="#334155" stroke-width="1.2" opacity="0.8" />
+
+    
+    <polygon points="0,-24 24,0 0,24 -24,0" fill="#0B1A17" stroke="#00E599" stroke-width="2" />
+    <polygon points="0,-10 10,0 0,10 -10,0" fill="#38BDF8" opacity="0.9" />
+
+    
+    <circle cx="-118" cy="-44" r="4.5" fill="#0B0F14" stroke="#38BDF8" stroke-width="1.8" />
+    <circle cx="-108" cy="54" r="4.5" fill="#0B0F14" stroke="#00E599" stroke-width="1.8" />
+    <circle cx="112" cy="-48" r="4.5" fill="#0B0F14" stroke="#00E599" stroke-width="1.8" />
+    <circle cx="114" cy="44" r="4.5" fill="#0B0F14" stroke="#F59E0B" stroke-width="1.8" />
+    <circle cx="0" cy="-78" r="4" fill="#38BDF8" />
+    <circle cx="0" cy="78" r="4" fill="#94A3B8" />
+
+    
+    <circle cx="-68" cy="-25" r="2.2" fill="#38BDF8" />
+    <circle cx="66" cy="-28" r="2.2" fill="#00E599" />
+    <circle cx="68" cy="26" r="2.2" fill="#F59E0B" />
+
+    
+    <text x="-126" y="-56" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">RECON</text>
+    <text x="-116" y="72" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">IDS / TCP</text>
+    <text x="120" y="-58" text-anchor="start" fill="#00E599" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">AI-GOV</text>
+    <text x="122" y="62" text-anchor="start" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">HITL</text>
+    <text x="0" y="-92" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.4">PACKETS</text>
+    <text x="0" y="98" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.4">WEB AUDIT</text>
+  </g>
+</svg>
