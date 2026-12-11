@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ghost Protocol — Ujas Gohil</title>
+  <desc id="desc">A dark technical dossier banner with a fine grid, network paths, and cyan and signal-green accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1015"/>
+      <stop offset="0.58" stop-color="#101A20"/>
+      <stop offset="1" stop-color="#0B1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9BFF75"/>
+      <stop offset="1" stop-color="#55D8E8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="47%" r="58%">
+      <stop offset="0" stop-color="#1B6570" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#1B6570" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#A5BEC4" stroke-opacity="0.075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#A5BEC4" fill-opacity="0.18"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A1015" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0A1015" stop-opacity="0.82"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+
+  <path d="M0 26H1200" stroke="#9BFF75" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M0 334H1200" stroke="#55D8E8" stroke-opacity="0.28" stroke-width="1"/>
+  <path d="M742 0L930 360M928 0L1116 360" stroke="#9BB9C0" stroke-opacity="0.06" stroke-width="1"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M735 72H846V118H934V80H1092" stroke="#9BFF75" stroke-opacity="0.78" stroke-width="1.7"/>
+    <path d="M700 175H815V222H912V183H1010V238H1145" stroke="#55D8E8" stroke-opacity="0.7" stroke-width="1.7"/>
+    <path d="M774 292H864V260H1000V302H1100" stroke="#9BFF75" stroke-opacity="0.48" stroke-width="1.4"/>
+    <path d="M880 118V155H1002V80M912 222V262" stroke="#9BB9C0" stroke-opacity="0.4" stroke-width="1.2"/>
+    <path d="M1034 183V132H1158" stroke="#55D8E8" stroke-opacity="0.42" stroke-width="1.2"/>
+  </g>
+
+  <g fill="#0D171D" stroke="url(#accent)" stroke-width="1.5">
+    <circle cx="846" cy="72" r="5"/><circle cx="934" cy="118" r="5"/>
+    <circle cx="1092" cy="80" r="5"/><circle cx="815" cy="175" r="5"/>
+    <circle cx="912" cy="222" r="5"/><circle cx="1010" cy="183" r="5"/>
+    <circle cx="1145" cy="238" r="5"/><circle cx="864" cy="292" r="5"/>
+    <circle cx="1000" cy="302" r="5"/><circle cx="1100" cy="302" r="5"/>
+    <circle cx="1158" cy="132" r="5"/>
+  </g>
+
+  <g transform="translate(910 118)" opacity="0.9">
+    <path d="M0 22L38 0L76 22V66L38 88L0 66Z" fill="#102127" fill-opacity="0.55" stroke="#55D8E8" stroke-opacity="0.42" stroke-width="1.2"/>
+    <path d="M20 31L38 21L56 31V53L38 63L20 53Z" fill="none" stroke="#9BFF75" stroke-width="1.5"/>
+    <path d="M31 43L37 49L48 36" fill="none" stroke="#9BFF75" stroke-width="2"/>
+  </g>
+
+  <rect x="62" y="62" width="5" height="226" rx="2.5" fill="url(#accent)"/>
+  <text x="91" y="78" fill="#9BFF75" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3.2">GHOST PROTOCOL  /  FIELD DOSSIER 001</text>
+  <text x="88" y="169" fill="#F2F7F7" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="1.2">UJAS GOHIL</text>
+  <text x="92" y="208" fill="#B6C8CC" font-family="Consolas, 'Courier New', monospace" font-size="18" letter-spacing="2.1">SECURITY ENGINEERING DOSSIER</text>
+  <path d="M92 233H552" stroke="#9BFF75" stroke-opacity="0.7" stroke-width="1.2"/>
+  <text x="92" y="267" fill="#D7E3E5" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0.35">THINK LIKE AN ATTACKER. BUILD LIKE A DEFENDER.</text>
+  <text x="92" y="303" fill="#86A0A6" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2.2">PYTHON  ·  NETWORK DEFENSE  ·  AI SECURITY</text>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.6" fill="#8EA8AD" opacity="0.74">
+    <text x="1060" y="45">SIGNAL / 01</text>
+    <text x="1070" y="344">G-P / 001</text>
+  </g>
+  <rect x="1164" y="62" width="8" height="8" rx="1" fill="#9BFF75"/>
+  <rect x="1180" y="62" width="8" height="8" rx="1" fill="#55D8E8"/>
+</svg>
